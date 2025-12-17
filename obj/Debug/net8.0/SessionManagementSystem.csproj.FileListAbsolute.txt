@@ -1,0 +1,14 @@
+C:\Users\user\RiderProjects\ConsoleApp7\bin\Debug\net8.0\SessionManagementSystem.exe
+C:\Users\user\RiderProjects\ConsoleApp7\bin\Debug\net8.0\SessionManagementSystem.deps.json
+C:\Users\user\RiderProjects\ConsoleApp7\bin\Debug\net8.0\SessionManagementSystem.runtimeconfig.json
+C:\Users\user\RiderProjects\ConsoleApp7\bin\Debug\net8.0\SessionManagementSystem.dll
+C:\Users\user\RiderProjects\ConsoleApp7\bin\Debug\net8.0\SessionManagementSystem.pdb
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\SessionManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\SessionManagementSystem.AssemblyInfoInputs.cache
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\SessionManagementSystem.AssemblyInfo.cs
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\SessionManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\SessionManagementSystem.dll
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\refint\SessionManagementSystem.dll
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\SessionManagementSystem.pdb
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\SessionManagementSystem.genruntimeconfig.cache
+C:\Users\user\RiderProjects\ConsoleApp7\obj\Debug\net8.0\ref\SessionManagementSystem.dll
